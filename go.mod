@@ -5,8 +5,8 @@ go 1.26.0
 require (
 	github.com/Luzifer/rconfig/v2 v2.6.3
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
-	github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager v0.6.1
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
+	github.com/aws/aws-sdk-go-v2/feature/s3/transfermanager v0.6.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
 	github.com/cheggaaa/pb/v3 v3.3.0
 	github.com/gofrs/uuid v4.4.0+incompatible
